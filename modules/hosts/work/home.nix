@@ -6,6 +6,7 @@
         dev-extra
 
         aerc
+        alsa
       ];
 
       home.packages = [
