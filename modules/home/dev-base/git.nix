@@ -30,6 +30,7 @@
         interactive.diffFilter = "delta --color-only";
         delta.navigate = "true";
         merge.conflictStyle = "zdiff3";
+        push.autoSetupRemote = "true";
       };
     };
   };
