@@ -2,6 +2,7 @@
   flake.modules.homeManager.extra-packages = {pkgs, ...}: let
     combinedDotnet = with pkgs.dotnetCorePackages;
       combinePackages [
+        sdk_8_0
         sdk_10_0
       ];
   in {
