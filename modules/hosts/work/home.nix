@@ -7,6 +7,7 @@
 
         aerc
         alsa
+        cliamp
       ];
 
       home.packages = [
