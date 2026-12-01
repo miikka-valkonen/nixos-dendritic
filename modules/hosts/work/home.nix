@@ -8,6 +8,7 @@
         aerc
         alsa
         cliamp
+        confluence-mcp
       ];
 
       home.packages = [
