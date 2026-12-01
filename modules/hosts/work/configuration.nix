@@ -11,8 +11,14 @@
 
     base16Scheme = "framer";
 
-    hostModule.imports = with config.flake.modules.nixos; [
-      user
-    ];
+    hostModule = {
+      imports = with config.flake.modules.nixos; [
+        user
+      ];
+
+      security.pki.certificateFiles = [
+        /etc/nixos/company-root.crt
+      ];
+    };
   };
 }
