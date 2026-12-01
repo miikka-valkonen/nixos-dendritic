@@ -23,7 +23,7 @@
         bind r source-file ~/.config/tmux/tmux.conf \; display-message "Config reloaded..."
         bind -T copy-mode-vi v send-keys -X begin-selection
         bind d kill-session
-        set-option -g detach-on-destroy off
+        set-option -g detach-on-destroy on
         bind -n M-h previous-window
         bind -n M-l next-window
         bind -n M-c copy-mode
@@ -32,6 +32,9 @@
         set -g @jump-bg-color '\e[0m\e[90m'
         set -g @jump-fg-color '\e[1m\e[31m'
         set -g @jump-keys 'tsraneiodhplfugjvmwybk'
+        set -g set-titles on
+        set -g set-titles-string '#S'
+
         # Smart pane switching with awareness of Vim splits.
         # See: https://github.com/christoomey/vim-tmux-navigator
         vim_pattern='(\S+/)?g?\.?(view|l?n?vim?x?|fzf)(diff)?(-wrapped)?'
